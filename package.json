@@ -3,7 +3,13 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:catalogo": "playwright test tests/catalog.spec.ts --project=chromium",
+    "test:carrito": "playwright test tests/cart.spec.ts --project=chromium"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
